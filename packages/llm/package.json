@@ -16,15 +16,15 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@ai-sdk/anthropic": "^4.0.111",
-    "@ai-sdk/google": "^4.0.128",
-    "@ai-sdk/groq": "^4.0.88",
-    "@ai-sdk/mistral": "^4.0.91",
-    "@ai-sdk/openai": "^4.0.125",
-    "@ai-sdk/openai-compatible": "^3.0.96",
+    "@ai-sdk/anthropic": "^4.0.115",
+    "@ai-sdk/google": "^4.0.133",
+    "@ai-sdk/groq": "^4.0.91",
+    "@ai-sdk/mistral": "^4.0.95",
+    "@ai-sdk/openai": "^4.0.130",
+    "@ai-sdk/openai-compatible": "^3.0.100",
     "@confinet/core": "workspace:*",
     "@confinet/i18n": "workspace:*",
-    "ai": "^7.0.184",
+    "ai": "^7.1.1",
     "zod": "^4.6.7"
   }
 }
