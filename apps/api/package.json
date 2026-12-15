@@ -20,7 +20,7 @@
     "@confinet/llm": "workspace:*",
     "better-auth": "^1.7.29",
     "drizzle-orm": "^0.45.4",
-    "hono": "^4.13.23",
+    "hono": "^5.0.1",
     "zod": "^4.6.7"
   },
   "devDependencies": {
